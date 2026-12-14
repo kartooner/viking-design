@@ -26,7 +26,8 @@ at minimum). Ensure every flow has a keyboard-only path and explicit focus state
 **UX Canon:** Draw from `reference/ux-canon.md`. Primary lenses: Garrett (Skeleton
 plane), Fitts's Law (target size + proximity), Hick's Law (choice reduction),
 Miller's Law (chunking), Krug (happy path, scan patterns), Storey
-(Evaluate and Refine steps are primary flows, not afterthoughts), Accessibility (keyboard
+(Evaluate and Refine steps are primary flows, not afterthoughts), Kuang & Fabricant
+(a repeated user mistake is a design defect, never user error), Accessibility (keyboard
 flows, focus management).
 
 ## Inputs
