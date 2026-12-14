@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.1 · 2026-12-14
+
+### Changed
+- Package renamed from `viking-design-framework` to `viking-design`.
+- README shows the current version.
+
+### Fixed
+- Terminal instructions now use `npx github:kartooner/viking-design <command>`. The old `npx viking-design` failed because the package isn't on npm.
+
 ## 1.1.0 · 2026-10-25
 
 ### Added
