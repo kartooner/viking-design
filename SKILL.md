@@ -119,6 +119,9 @@ All agents have access to `reference/ux-canon.md`, which maps these principles t
 | Laura Klein | *Build Better Products* |
 | Tom Greever | *Articulating Design Decisions* |
 | Jakob Nielsen | *10 Usability Heuristics for User Interface Design* |
+| Greg Storey | *Creative Intelligence* (with Erik Sagen's *AI as a Thought Partner, Not a Shortcut*) |
+| Jeff Gothelf & Josh Seiden | *Lean UX* |
+| Cliff Kuang & Robert Fabricant | *User Friendly* |
 | W3C WAI | *Web Content Accessibility Guidelines (WCAG) 2.2* |
 
 Full reading list: **https://www.kartooner.com/recommended-books/**

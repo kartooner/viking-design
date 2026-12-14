@@ -2,7 +2,7 @@
 
 An **AI-intent-first UX product design methodology** for teams building with AI. Viking gives you a clear, disciplined sequence — from value assessment to engineering handoff — so you build the right thing before you build the thing.
 
-**Version 1.1.1** · [Changelog](CHANGELOG.md)
+**Version 1.2.0** · [Changelog](CHANGELOG.md)
 
 ---
 
@@ -92,6 +92,9 @@ Viking is not built in a vacuum. Every agent in the High Council draws from a sh
 | Laura Klein | *Build Better Products* | Hypothesis-driven design, lean UX research, and defining success before you build |
 | Tom Greever | *Articulating Design Decisions* | The three-part rationale structure (what, why, how it's better) that makes design decisions durable |
 | Jakob Nielsen | *10 Usability Heuristics* | The baseline quality review at every milestone — visibility of status and user control are blockers on AI features |
+| Greg Storey | *Creative Intelligence* | Thinking with AI, not just prompting it: diverge before converging, five AI collaboration modes, and the Evaluate step people skip. Paired with Erik Sagen's [*AI as a Thought Partner, Not a Shortcut*](https://medium.com/paychex-ux/ai-as-a-thought-partner-not-a-shortcut-3859d5b486ed) |
+| Jeff Gothelf & Josh Seiden | *Lean UX* | Outcomes over outputs, the Lean UX hypothesis statement, and testing the riskiest, most valuable assumption first |
+| Cliff Kuang & Robert Fabricant | *User Friendly* | "User error" is design error; status shows what actually happened, not what was requested |
 | W3C WAI | *WCAG 2.2* | POUR principles baked into every deliverable: contrast, keyboard access, touch targets, screen reader parity |
 
 Full reading list: **[kartooner.com/recommended-books](https://www.kartooner.com/recommended-books/)**
@@ -114,7 +117,7 @@ viking-design/
 │   ├── viking-content-designer.md # 6. Bragi (Content Designer)
 │   └── viking-handoff-specialist.md # 7. Thor (Handoff Specialist)
 ├── reference/                # Shared methodology references
-│   ├── ux-canon.md           # UX intellectual foundation (all 8 sources)
+│   ├── ux-canon.md           # UX intellectual foundation (all 11 sources)
 │   ├── gate.md               # The 5 Gates in full
 │   ├── map.md                # Things, States, Rules guide
 │   ├── skill-chain.md        # Council sequence and role responsibilities
@@ -138,7 +141,7 @@ The **Viking Design Framework** is a synthesis created by **Erik Sagen**. It bui
 
 The **5 Gates**, **Things, States, Rules** orchestration logic, and the **High Council** agentic chain are original contributions by Erik Sagen.
 
-Methodology draws from the works of Norman, Garrett, Krug, Yablonski, Klein, Greever, and Nielsen. See [`reference/ux-canon.md`](./reference/ux-canon.md) for the full canon with application rules per agent.
+Methodology draws from the works of Norman, Garrett, Krug, Yablonski, Klein, Greever, Nielsen, Storey, Gothelf and Seiden, and Kuang and Fabricant. See [`reference/ux-canon.md`](./reference/ux-canon.md) for the full canon with application rules per agent.
 
 ## ⚖️ License
 

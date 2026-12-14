@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.0 · 2026-12-14
+
+### Added
+- UX canon: Greg Storey's *Creative Intelligence*, with Erik Sagen's *AI as a Thought Partner, Not a Shortcut* as a companion. Collaboration modes, the Evaluate step, validation checkpoints, the sandwich check, and AI disclosure as a mirror.
+- UX canon: Gothelf and Seiden's *Lean UX*. Outcomes over outputs, the Lean UX hypothesis, and risk/value prioritization.
+- UX canon: Kuang and Fabricant's *User Friendly*. Design error over user error, and actual state over commanded state.
+- `map.md`: name the AI collaboration mode and the evaluate point at each AI touchpoint.
+- Agent profiles reference the new sources in their canon lenses.
+
+### Fixed
+- `ux-canon.md` had two sections numbered 4.
+
 ## 1.1.1 · 2026-12-14
 
 ### Changed
