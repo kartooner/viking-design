@@ -39,13 +39,15 @@ npm run setup
 
 Inside Claude Code or Gemini CLI, type `/viking-design` to open the Discovery Map. Every subcommand is listed in `SKILL.md` and the README.
 
-Outside an AI tool, the CLI prints the same map and runs the scripts:
+Outside an AI tool, the CLI prints the same map and runs the scripts. It runs straight from GitHub; the package is not on npm.
 
 ```bash
-npx viking-design            # Discovery Map
-npx viking-design audit src  # Slop detector on a folder
-npx viking-design document . # Draft a DESIGN.md
+npx github:kartooner/viking-design            # Discovery Map
+npx github:kartooner/viking-design audit src  # Slop detector on a folder
+npx github:kartooner/viking-design document . # Draft a DESIGN.md
 ```
+
+From a clone, use `node bin/viking.js` with the same arguments.
 
 ## 4. Before a release
 
