@@ -2,6 +2,8 @@
 
 An **AI-intent-first UX product design methodology** for teams building with AI. Viking gives you a clear, disciplined sequence — from value assessment to engineering handoff — so you build the right thing before you build the thing.
 
+**Version 1.1.1** · [Changelog](CHANGELOG.md)
+
 ---
 
 ## 📖 Methodology
