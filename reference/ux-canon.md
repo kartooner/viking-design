@@ -243,6 +243,24 @@ every AI touchpoint in the system map, and marks where the Evaluate step
 happens and who does it. If the user can only accept or ignore the output,
 the feature is a vending machine. Redesign it or log why that is fine.
 
+### Companion: Erik Sagen — AI as a Thought Partner, Not a Shortcut
+
+**Reframe before you optimize.** "Help me make the best tuna sandwich" is a
+shortcut prompt. A thought partner asks whether to make a sandwich at all,
+who it's for, what's in season, and whether tuna is what you want. The result
+is a rethought lunch, not a better sandwich. The same goes for design asks:
+question the ask before refining the answer.
+
+**The process is the proof.** AI collaboration is worth it when the reasoning
+behind the output gets clearer, not just when the output gets better. A yes/no
+"Did you use AI?" checkbox misses this. The better question is "How did AI help
+you think better?"
+
+**Application rule:** The Creative Strategist runs the sandwich check on every
+ask: name at least one question that reframes it before writing the brief. The
+Content Designer writes AI disclosure as a role (what the AI did, what the
+person decided), never as a bare "AI-generated" badge.
+
 ---
 
 ## 9. Accessibility Baseline
@@ -291,10 +309,10 @@ into every plane of UX. No feature ships without meeting this baseline.
 |---|---|
 | Creative Director | Garrett (Strategy plane), Nielsen H1/H3 as review lens, Greever (stakeholder communication), Storey (validation checkpoints — the council's own confident claims get checked) |
 | UX Researcher | Klein (three research questions, hypothesis framing), Nielsen (heuristic evaluation), Storey (the two blind-spot questions before closing research) |
-| Creative Strategist | Garrett (Strategy + Scope planes), Klein (segment ruthlessly, define success first), Storey (diverge before converging — more than one framing before choosing) |
+| Creative Strategist | Garrett (Strategy + Scope planes), Klein (segment ruthlessly, define success first), Storey (diverge before converging — more than one framing before choosing), Sagen (sandwich check: reframe the ask before refining it) |
 | Systems Architect | Garrett (Structure plane), Norman (conceptual models, mappings, constraints), Tesler's Law, Doherty Threshold, Storey (collaboration mode and Evaluate step per AI touchpoint) |
 | Flow Designer | Garrett (Skeleton plane), Norman (seven stages of action, affordances, feedback), Fitts's Law, Hick's Law, Miller's Law, Krug (happy path), Storey (Evaluate and Refine are primary flow steps), Accessibility (keyboard + focus) |
-| Content Designer | Norman (signifiers, affordances — copy fills gaps design should close), Krug (omit needless words, self-evidence), Peak-End Rule, Nielsen H2/H9/H10, Accessibility (copy requirements) |
+| Content Designer | Norman (signifiers, affordances — copy fills gaps design should close), Krug (omit needless words, self-evidence), Peak-End Rule, Nielsen H2/H9/H10, Sagen (AI disclosure names the AI's role, not a badge), Accessibility (copy requirements) |
 | Handoff Specialist | Greever (three-part rationale), Garrett (Surface plane), Norman (feedback in spec — every state must respond), Accessibility (contrast, targets, ARIA) |
 
 ---
@@ -315,6 +333,7 @@ go back to the book.
 | Tom Greever | *Articulating Design Decisions: Communicate with Stakeholders, Keep Your Sanity, and Deliver the Best User Experience* (2nd ed.) | 2020, O'Reilly | The three-part decision structure, stakeholder communication, and making design rationale durable |
 | Jakob Nielsen | *10 Usability Heuristics for User Interface Design* | 1994, Nielsen Norman Group (updated 2020) | The baseline quality review lens applied at every milestone by the Creative Director |
 | Greg Storey | *Creative Intelligence: Don't Ask AI, Think With It* | 2025, Brilliantcrank | Thinking with AI instead of prompting it: divergent and convergent modes, five AI collaboration modes, the Engage → Generate → Evaluate → Refine → Apply workflow, and validation checkpoints for confident AI errors |
+| Erik Sagen | *AI as a Thought Partner, Not a Shortcut* (Paychex UX, Medium) | 2025 | Companion to Storey: reframe the ask before optimizing it (the tuna sandwich), and judge AI collaboration by the clarity of the process, not the output. https://medium.com/paychex-ux/ai-as-a-thought-partner-not-a-shortcut-3859d5b486ed |
 | W3C Web Accessibility Initiative | *Web Content Accessibility Guidelines (WCAG) 2.2* | 2023, W3C Recommendation | POUR principles and the minimum accessibility requirements built into every deliverable |
 
 **Full reading list:** https://www.kartooner.com/recommended-books/
