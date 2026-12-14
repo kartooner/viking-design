@@ -2,6 +2,8 @@
 
 An **AI-intent-first UX product design methodology** for teams building with AI. Viking gives you a clear, disciplined sequence — from value assessment to engineering handoff — so you build the right thing before you build the thing.
 
+**Version 1.1.1** · [Changelog](CHANGELOG.md)
+
 ---
 
 ## 📖 Methodology
@@ -63,7 +65,11 @@ Learn more at **[kartooner.com/frameworks/viking](https://www.kartooner.com/fram
 
 No CLI? Browse the agents and paste any prompt directly into Claude, Copilot, or ChatGPT.
 
-The same commands work from a terminal (`npx viking-design audit src`) for the slop detector and the `DESIGN.md` drafter.
+The slop detector and the `DESIGN.md` drafter also run from a terminal, straight from GitHub:
+
+```bash
+npx github:kartooner/viking-design audit src
+```
 
 ---
 
