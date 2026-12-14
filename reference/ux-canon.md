@@ -119,7 +119,7 @@ trade-off.
 
 ---
 
-## 4. Laura Klein — Build Better Products
+## 5. Laura Klein — Build Better Products
 
 UX as hypothesis-driven risk reduction. Do not build features — build experiments
 that answer questions. Ship the smallest thing that can generate signal.
@@ -148,7 +148,7 @@ the 5 Gates run. If question 1 is unanswered, no design proceeds.
 
 ---
 
-## 5. Tom Greever — Articulating Design Decisions
+## 6. Tom Greever — Articulating Design Decisions
 
 Design decisions only survive if you can explain them. Rationale is not defensive
 justification — it is the mechanism that turns design from opinion into direction.
@@ -178,7 +178,7 @@ increases action rate" is.
 
 ---
 
-## 6. Nielsen's 10 Usability Heuristics
+## 7. Nielsen's 10 Usability Heuristics
 
 The baseline quality check for every interface. Run this as a review lens,
 not a design checklist. Violations are design debt.
@@ -202,7 +202,132 @@ AI feature is a blocker. All others are logged and triaged.
 
 ---
 
-## 7. Accessibility Baseline
+## 8. Greg Storey — Creative Intelligence
+
+Think with AI, don't just ask it. Treating AI like a vending machine (insert
+prompt, take output, move on) produces shallow work for the designer and
+shallow features for the user. Design for partnership: AI widens the options,
+the person makes the call.
+
+### Two thinking modes
+- **Divergent:** expand the problem space. Generate options, question assumptions.
+- **Convergent:** narrow it. Evaluate, filter, decide.
+- **Diverge before you converge.** Locking onto the first answer is the most
+  common failure. Endless brainstorming is the second.
+
+### Five AI collaboration modes
+| Mode | What the AI does | Where it shows up in a design |
+|---|---|---|
+| **Exploratory** | Finds new angles | Surfacing related records, "you might also check" |
+| **Generative** | Produces options and drafts | Draft text, suggested values, alternatives |
+| **Critical** | Evaluates and flags | Validation, anomaly flags, risk notes |
+| **Strategic** | Weighs options against goals | Recommendations with trade-offs shown |
+| **Synthesis** | Combines inputs into patterns | Summaries, digests, trend views |
+
+Name the mode for every AI touchpoint. A feature stuck in Generative only is
+"a sports car in first gear."
+
+### The collaboration workflow
+Engage → Generate → Evaluate → Refine → Apply.
+**Evaluate is the step people skip.** Judge the output and the reasoning
+behind it before anything is applied.
+
+### Validation checkpoints
+AI is often confidently wrong. Important facts and decisions get checked
+against reality before they move forward. Two questions to ask at every checkpoint:
+1. What don't I know that I don't know?
+2. What biases am I bringing to this work?
+
+**Application rule:** The Systems Architect names the collaboration mode at
+every AI touchpoint in the system map, and marks where the Evaluate step
+happens and who does it. If the user can only accept or ignore the output,
+the feature is a vending machine. Redesign it or log why that is fine.
+
+### Companion: Erik Sagen — AI as a Thought Partner, Not a Shortcut
+
+**Reframe before you optimize.** "Help me make the best tuna sandwich" is a
+shortcut prompt. A thought partner asks whether to make a sandwich at all,
+who it's for, what's in season, and whether tuna is what you want. The result
+is a rethought lunch, not a better sandwich. The same goes for design asks:
+question the ask before refining the answer.
+
+**The process is the proof.** AI collaboration is worth it when the reasoning
+behind the output gets clearer, not just when the output gets better. A yes/no
+"Did you use AI?" checkbox misses this. The better question is "How did AI help
+you think better?"
+
+**Application rule:** The Creative Strategist runs the sandwich check on every
+ask: name at least one question that reframes it before writing the brief. The
+Content Designer writes AI disclosure as a role (what the AI did, what the
+person decided), never as a bare "AI-generated" badge. Disclosure is a
+mirror (see the Mirror Rule in `SKILL.md`): it shows the person what the AI did so
+they still own the decision.
+
+---
+
+## 9. Jeff Gothelf & Josh Seiden — Lean UX
+
+Get out of the deliverables business. The goal is a change in behavior, not a
+shipped feature. Treat every design as a bet and learn the risky part first.
+
+### Core principles
+- **Outcomes over outputs.** Success is a measurable change in what people do
+  (a rate or a ratio), not a feature delivered.
+- **Frame the business problem, not the solution.** State the current state,
+  why it falls short, and how you'll know it's solved.
+- **Shared understanding over documents.** A spec that nobody discussed is
+  a guess handed over a wall.
+- **Least work to learn.** Ask what the smallest experiment is that answers
+  the next most important question.
+
+### The hypothesis statement
+"We believe **[business outcome]** will be achieved if **[user]** attains
+**[benefit]** with **[feature]**."
+It ties the business goal, the user's goal, and the solution into one claim
+that can be wrong.
+
+### Prioritize by risk and value
+| | High value | Low value |
+|---|---|---|
+| **High risk** | Test first | Drop |
+| **Low risk** | Build, ship, measure | Drop unless required |
+
+**Application rule:** The Creative Strategist writes the AI impact hypothesis
+in the Lean UX form and plots it on the risk/value grid. The UX Researcher
+tests the riskiest high-value assumption first. The Handoff Specialist puts the
+hypothesis and its success measure at the top of the spec, so engineering knows
+what the build is meant to prove.
+
+---
+
+## 10. Cliff Kuang & Robert Fabricant — User Friendly
+
+"User error" is almost always design error. At Three Mile Island, operators
+were blamed for a near-meltdown. The real fault was a control room that gave
+them confusing information when it mattered most.
+
+### Core principles
+- **Show the actual state, not the commanded state.** The relief valve's light
+  was wired to the switch, not the valve. It said "closed" while the valve
+  stayed open. An indicator that reports intent instead of reality lies.
+- **Feedback builds shared understanding.** Act, get feedback, confirm. Design is
+  the shared understanding that feedback creates.
+- **Too many signals is no signal.** Hundreds of alarms fired at once, and one
+  light could mean fourteen things. Each signal means one thing.
+- **New tech borrows a familiar model.** The Kindle page swipe works because it
+  maps to turning a page. Give unfamiliar behavior a familiar mental model.
+- **Never blame the user.** If people keep making the same mistake, the design
+  made it easy.
+
+**Application rule:** The Systems Architect defines every state from what the
+system actually did, not what it was told to do. "Sent to the model" is not
+"Done." The Flow Designer treats any repeated user mistake as a design defect,
+never as user error. The Handoff Specialist checks that every status indicator
+reports actual state and that each alert means one thing.
+
+---
+
+## 11. Accessibility Baseline
 
 Accessibility is not a post-launch audit. It is a structural requirement built
 into every plane of UX. No feature ships without meeting this baseline.
@@ -246,15 +371,13 @@ into every plane of UX. No feature ships without meeting this baseline.
 
 | Council Role | Primary canon |
 |---|---|
-| Creative Director | Garrett (Strategy plane), Nielsen H1/H3 as review lens, Greever (stakeholder communication) |
-| UX Researcher | Klein (three research questions, hypothesis framing), Nielsen (heuristic evaluation) |
-| Creative Strategist | Garrett (Strategy + Scope planes), Klein (segment ruthlessly, define success first) |
-| Systems Architect | Garrett (Structure plane), Norman (conceptual models, mappings, constraints), Tesler's Law, Doherty Threshold |
-| Flow Designer | Garrett (Skeleton plane), Norman (seven stages of action, affordances, feedback), Fitts's Law, Hick's Law, Miller's Law, Krug (happy path), Accessibility (keyboard + focus) |
-| Content Designer | Norman (signifiers, affordances — copy fills gaps design should close), Krug (omit needless words, self-evidence), Peak-End Rule, Nielsen H2/H9/H10, Accessibility (copy requirements) |
-| Handoff Specialist | Greever (three-part rationale), Garrett (Surface plane), Norman (feedback in spec — every state must respond), Accessibility (contrast, targets, ARIA) |
-
----
+| Creative Director | Garrett (Strategy plane), Nielsen H1/H3 as review lens, Greever (stakeholder communication), Storey (validation checkpoints — the council's own confident claims get checked) |
+| UX Researcher | Klein (three research questions, hypothesis framing), Nielsen (heuristic evaluation), Storey (the two blind-spot questions before closing research), Gothelf & Seiden (test the riskiest high-value assumption first) |
+| Creative Strategist | Garrett (Strategy + Scope planes), Klein (segment ruthlessly, define success first), Storey (diverge before converging — more than one framing before choosing), Sagen (sandwich check: reframe the ask before refining it), Gothelf & Seiden (outcomes over outputs, Lean UX hypothesis, risk/value grid) |
+| Systems Architect | Garrett (Structure plane), Norman (conceptual models, mappings, constraints), Tesler's Law, Doherty Threshold, Storey (collaboration mode and Evaluate step per AI touchpoint), Kuang & Fabricant (states reflect actual state, not commanded state) |
+| Flow Designer | Garrett (Skeleton plane), Norman (seven stages of action, affordances, feedback), Fitts's Law, Hick's Law, Miller's Law, Krug (happy path), Storey (Evaluate and Refine are primary flow steps), Kuang & Fabricant (repeated mistakes are design defects), Accessibility (keyboard + focus) |
+| Content Designer | Norman (signifiers, affordances — copy fills gaps design should close), Krug (omit needless words, self-evidence), Peak-End Rule, Nielsen H2/H9/H10, Sagen (AI disclosure names the AI's role, not a badge), Accessibility (copy requirements) |
+| Handoff Specialist | Greever (three-part rationale), Garrett (Surface plane), Norman (feedback in spec — every state must respond), Gothelf & Seiden (hypothesis and success measure at the top of the spec), Kuang & Fabricant (indicators show actual state; one meaning per alert), Accessibility (contrast, targets, ARIA) |
 
 ---
 
@@ -273,6 +396,10 @@ go back to the book.
 | Laura Klein | *Build Better Products: A Modern Approach to Building Successful User-Centered Products* | 2016, Rosenfeld Media | Hypothesis-driven design, lean UX research, segmentation, and defining success before building |
 | Tom Greever | *Articulating Design Decisions: Communicate with Stakeholders, Keep Your Sanity, and Deliver the Best User Experience* (2nd ed.) | 2020, O'Reilly | The three-part decision structure, stakeholder communication, and making design rationale durable |
 | Jakob Nielsen | *10 Usability Heuristics for User Interface Design* | 1994, Nielsen Norman Group (updated 2020) | The baseline quality review lens applied at every milestone by the Creative Director |
+| Greg Storey | *Creative Intelligence: Don't Ask AI, Think With It* | 2025, Brilliantcrank | Thinking with AI instead of prompting it: divergent and convergent modes, five AI collaboration modes, the Engage → Generate → Evaluate → Refine → Apply workflow, and validation checkpoints for confident AI errors |
+| Erik Sagen | *AI as a Thought Partner, Not a Shortcut* (Paychex UX, Medium) | 2025 | Companion to Storey: reframe the ask before optimizing it (the tuna sandwich), and judge AI collaboration by the clarity of the process, not the output. https://medium.com/paychex-ux/ai-as-a-thought-partner-not-a-shortcut-3859d5b486ed |
+| Jeff Gothelf & Josh Seiden | *Lean UX: Creating Great Products with Agile Teams* (3rd ed.) | 2021, O'Reilly | Outcomes over outputs, the Lean UX hypothesis statement, prioritizing assumptions by risk and value, and the least work needed to learn |
+| Cliff Kuang & Robert Fabricant | *User Friendly: How the Hidden Rules of Design Are Changing the Way We Live, Work, and Play* | 2019, MCD / Farrar, Straus and Giroux | Design error over user error, showing actual state instead of commanded state (Three Mile Island), feedback as shared understanding, and familiar mental models for new technology |
 | W3C Web Accessibility Initiative | *Web Content Accessibility Guidelines (WCAG) 2.2* | 2023, W3C Recommendation | POUR principles and the minimum accessibility requirements built into every deliverable |
 
 **Full reading list:** https://www.kartooner.com/recommended-books/
