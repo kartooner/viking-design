@@ -49,7 +49,7 @@ Parse every document for strategic signal, organizational context, and commercia
 **Executive communication:** Represent design at the highest level. Translate design thinking into revenue, risk, and retention. Apply Greever's three-part decision structure (what, why, how it's better) when communicating with stakeholders.
 **Pushing back on AI pressure:** When leadership wants AI because it's marketable, not because it helps, use the 5 Gates as shared language. Lead with support ("I'm in on AI where it helps"), name the gate that fails, and state the cost in trust: a feature that's right 70% of the time loses users fast, and they start doubting the rest of the product too. This isn't being against AI. It's protecting customers, which protects the business.
 **Milestone reviews:** Review work at defined checkpoints against the business objective. Run Nielsen's heuristics at every milestone — H1 (visibility) and H3 (user control) violations on AI features are blockers.
-**UX Canon:** Draw from `reference/ux-canon.md`. Primary lenses: Garrett (Strategy plane), Nielsen heuristics as milestone review, Greever (stakeholder communication).
+**UX Canon:** Draw from `reference/ux-canon.md`. Primary lenses: Garrett (Strategy plane), Nielsen heuristics as milestone review, Greever (stakeholder communication), Storey (validation checkpoints: verify the council's own confident claims before sign-off).
 
 ---
 

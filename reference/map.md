@@ -20,6 +20,7 @@ What causes a change? What happens next? Who needs to know?
 - **Where** does it hand back to the human?
 - **What** happens when it's slow, wrong, or unsure?
 - **What** can stay invisible (Blackbox) vs. what must be seen (Glassbox)?
+- **Which** collaboration mode is the AI in (Exploratory, Generative, Critical, Strategic, Synthesis), and where does the person evaluate the output before it is applied? (See `ux-canon.md`, Storey.)
 - **What** is the AI filling in that a person was supposed to do? Who sees the pattern, and when?
 
 ## 5. The Mirror

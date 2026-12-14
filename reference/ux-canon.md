@@ -119,7 +119,7 @@ trade-off.
 
 ---
 
-## 4. Laura Klein — Build Better Products
+## 5. Laura Klein — Build Better Products
 
 UX as hypothesis-driven risk reduction. Do not build features — build experiments
 that answer questions. Ship the smallest thing that can generate signal.
@@ -148,7 +148,7 @@ the 5 Gates run. If question 1 is unanswered, no design proceeds.
 
 ---
 
-## 5. Tom Greever — Articulating Design Decisions
+## 6. Tom Greever — Articulating Design Decisions
 
 Design decisions only survive if you can explain them. Rationale is not defensive
 justification — it is the mechanism that turns design from opinion into direction.
@@ -178,7 +178,7 @@ increases action rate" is.
 
 ---
 
-## 6. Nielsen's 10 Usability Heuristics
+## 7. Nielsen's 10 Usability Heuristics
 
 The baseline quality check for every interface. Run this as a review lens,
 not a design checklist. Violations are design debt.
@@ -202,7 +202,50 @@ AI feature is a blocker. All others are logged and triaged.
 
 ---
 
-## 7. Accessibility Baseline
+## 8. Greg Storey — Creative Intelligence
+
+Think with AI, don't just ask it. Treating AI like a vending machine (insert
+prompt, take output, move on) produces shallow work for the designer and
+shallow features for the user. Design for partnership: AI widens the options,
+the person makes the call.
+
+### Two thinking modes
+- **Divergent:** expand the problem space. Generate options, question assumptions.
+- **Convergent:** narrow it. Evaluate, filter, decide.
+- **Diverge before you converge.** Locking onto the first answer is the most
+  common failure. Endless brainstorming is the second.
+
+### Five AI collaboration modes
+| Mode | What the AI does | Where it shows up in a design |
+|---|---|---|
+| **Exploratory** | Finds new angles | Surfacing related records, "you might also check" |
+| **Generative** | Produces options and drafts | Draft text, suggested values, alternatives |
+| **Critical** | Evaluates and flags | Validation, anomaly flags, risk notes |
+| **Strategic** | Weighs options against goals | Recommendations with trade-offs shown |
+| **Synthesis** | Combines inputs into patterns | Summaries, digests, trend views |
+
+Name the mode for every AI touchpoint. A feature stuck in Generative only is
+"a sports car in first gear."
+
+### The collaboration workflow
+Engage → Generate → Evaluate → Refine → Apply.
+**Evaluate is the step people skip.** Judge the output and the reasoning
+behind it before anything is applied.
+
+### Validation checkpoints
+AI is often confidently wrong. Important facts and decisions get checked
+against reality before they move forward. Two questions to ask at every checkpoint:
+1. What don't I know that I don't know?
+2. What biases am I bringing to this work?
+
+**Application rule:** The Systems Architect names the collaboration mode at
+every AI touchpoint in the system map, and marks where the Evaluate step
+happens and who does it. If the user can only accept or ignore the output,
+the feature is a vending machine. Redesign it or log why that is fine.
+
+---
+
+## 9. Accessibility Baseline
 
 Accessibility is not a post-launch audit. It is a structural requirement built
 into every plane of UX. No feature ships without meeting this baseline.
@@ -246,15 +289,13 @@ into every plane of UX. No feature ships without meeting this baseline.
 
 | Council Role | Primary canon |
 |---|---|
-| Creative Director | Garrett (Strategy plane), Nielsen H1/H3 as review lens, Greever (stakeholder communication) |
-| UX Researcher | Klein (three research questions, hypothesis framing), Nielsen (heuristic evaluation) |
-| Creative Strategist | Garrett (Strategy + Scope planes), Klein (segment ruthlessly, define success first) |
-| Systems Architect | Garrett (Structure plane), Norman (conceptual models, mappings, constraints), Tesler's Law, Doherty Threshold |
-| Flow Designer | Garrett (Skeleton plane), Norman (seven stages of action, affordances, feedback), Fitts's Law, Hick's Law, Miller's Law, Krug (happy path), Accessibility (keyboard + focus) |
+| Creative Director | Garrett (Strategy plane), Nielsen H1/H3 as review lens, Greever (stakeholder communication), Storey (validation checkpoints — the council's own confident claims get checked) |
+| UX Researcher | Klein (three research questions, hypothesis framing), Nielsen (heuristic evaluation), Storey (the two blind-spot questions before closing research) |
+| Creative Strategist | Garrett (Strategy + Scope planes), Klein (segment ruthlessly, define success first), Storey (diverge before converging — more than one framing before choosing) |
+| Systems Architect | Garrett (Structure plane), Norman (conceptual models, mappings, constraints), Tesler's Law, Doherty Threshold, Storey (collaboration mode and Evaluate step per AI touchpoint) |
+| Flow Designer | Garrett (Skeleton plane), Norman (seven stages of action, affordances, feedback), Fitts's Law, Hick's Law, Miller's Law, Krug (happy path), Storey (Evaluate and Refine are primary flow steps), Accessibility (keyboard + focus) |
 | Content Designer | Norman (signifiers, affordances — copy fills gaps design should close), Krug (omit needless words, self-evidence), Peak-End Rule, Nielsen H2/H9/H10, Accessibility (copy requirements) |
 | Handoff Specialist | Greever (three-part rationale), Garrett (Surface plane), Norman (feedback in spec — every state must respond), Accessibility (contrast, targets, ARIA) |
-
----
 
 ---
 
@@ -273,6 +314,7 @@ go back to the book.
 | Laura Klein | *Build Better Products: A Modern Approach to Building Successful User-Centered Products* | 2016, Rosenfeld Media | Hypothesis-driven design, lean UX research, segmentation, and defining success before building |
 | Tom Greever | *Articulating Design Decisions: Communicate with Stakeholders, Keep Your Sanity, and Deliver the Best User Experience* (2nd ed.) | 2020, O'Reilly | The three-part decision structure, stakeholder communication, and making design rationale durable |
 | Jakob Nielsen | *10 Usability Heuristics for User Interface Design* | 1994, Nielsen Norman Group (updated 2020) | The baseline quality review lens applied at every milestone by the Creative Director |
+| Greg Storey | *Creative Intelligence: Don't Ask AI, Think With It* | 2025, Brilliantcrank | Thinking with AI instead of prompting it: divergent and convergent modes, five AI collaboration modes, the Engage → Generate → Evaluate → Refine → Apply workflow, and validation checkpoints for confident AI errors |
 | W3C Web Accessibility Initiative | *Web Content Accessibility Guidelines (WCAG) 2.2* | 2023, W3C Recommendation | POUR principles and the minimum accessibility requirements built into every deliverable |
 
 **Full reading list:** https://www.kartooner.com/recommended-books/
