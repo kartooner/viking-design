@@ -83,3 +83,8 @@ test('every SKILL.md subcommand is known to the CLI', () => {
     assert.equal(result.status, 0, cmd);
   }
 });
+
+test('SKILL.md description says when to use it', () => {
+  const description = read('SKILL.md').match(/^description: (.+)$/m)[1];
+  assert.match(description, /Use when/);
+});

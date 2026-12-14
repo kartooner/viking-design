@@ -1,6 +1,6 @@
 ---
 name: viking-design
-description: An AI-intent-first UX product design methodology and agentic framework by Erik Sagen.
+description: AI-intent-first UX product design methodology by Erik Sagen. Use when framing a product problem, checking whether a feature needs AI (the 5 Gates), mapping things, states, and rules, writing UI recipes or UX copy, writing handoff specs, or auditing a design for AI slop.
 ---
 
 # Viking Design Framework Orchestrator

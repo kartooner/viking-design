@@ -2,7 +2,7 @@
 
 An **AI-intent-first UX product design methodology** for teams building with AI. Viking gives you a clear, disciplined sequence — from value assessment to engineering handoff — so you build the right thing before you build the thing.
 
-**Version 1.2.0** · [Changelog](CHANGELOG.md)
+**Version 1.2.1** · [Changelog](CHANGELOG.md)
 
 ---
 
@@ -24,7 +24,7 @@ Seven specialized agents. One direction. Nothing ships until every role has sign
 
 | # | Agent | Role | Mandate |
 |---|---|---|---|
-| 1 | **Odin** | Creative Director | Sets the mandate, guards the aesthetic, leads the 5 Gates review |
+| 1 | **Odin** | Creative Director | Sets the mandate, guards the aesthetic, signs off on the 5 Gates |
 | 2 | **Mimir** | UX Researcher | Runs the fit assessment, surfaces user vocabulary, audits mental models |
 | 3 | **Tyr** | Creative Strategist | Frames the problem, maps user hats, sizes the opportunity |
 | 4 | **Heimdall** | Systems Architect | Maps Things, States, and Rules; defines AI placement and HITL moments |
@@ -40,7 +40,7 @@ Seven specialized agents. One direction. Nothing ships until every role has sign
 npx skills add kartooner/viking-design
 ```
 
-Works with **Claude Code CLI** and **Gemini CLI**. Viking auto-detects MCP tools in your environment (Figma, Pencil, Miro) and adapts its output accordingly.
+Works with **Claude Code CLI** and **Gemini CLI**. Viking checks for design MCP tools in your environment (Figma, Pencil, Miro) and uses them when they are connected. Otherwise it writes Markdown. See [`reference/tooling.md`](./reference/tooling.md).
 
 Prefer to clone? `git clone` this repo, then run `npm run setup` to copy the skill into `~/.claude/skills/viking-design`. Node 18+ is the only requirement.
 

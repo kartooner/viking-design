@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.1 · 2026-12-14
+
+### Changed
+- SKILL.md description now says when to use the skill, so it loads for the right requests.
+- `tooling.md`: design tools add to the Markdown deliverable, never replace it. Heimdall still writes the map as text when a whiteboard is connected. Thor hands off tokens through `DESIGN.md` and asks before syncing them to Figma, instead of pushing automatically.
+- README describes tool detection the way SKILL.md does it.
+
+### Fixed
+- README and `skill-chain.md` said Odin leads the 5 Gates. Mimir runs them and Odin signs off, as SKILL.md and both agent profiles say.
+
 ## 1.2.0 · 2026-12-14
 
 ### Added
