@@ -259,7 +259,9 @@ you think better?"
 **Application rule:** The Creative Strategist runs the sandwich check on every
 ask: name at least one question that reframes it before writing the brief. The
 Content Designer writes AI disclosure as a role (what the AI did, what the
-person decided), never as a bare "AI-generated" badge.
+person decided), never as a bare "AI-generated" badge. Disclosure is a
+mirror (see the Mirror Rule in `SKILL.md`): it shows the person what the AI did so
+they still own the decision.
 
 ---
 
