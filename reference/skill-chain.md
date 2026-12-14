@@ -6,7 +6,7 @@ This document defines the specialized roles and the collaboration sequence withi
 
 ### 1. Odin (Creative Director)
 - **Entry Point**: Receives the initial brief.
-- **Mandate**: Leads the **5 Gates** review. Sets the creative mandate and business goals.
+- **Mandate**: Sets the creative mandate and business goals. Signs off on the **5 Gates** review that Mimir runs. Owns the final quality audit after the chain.
 - **Reference**: `agents/viking-director.md`
 
 ### 2. Mimir (UX Researcher)
