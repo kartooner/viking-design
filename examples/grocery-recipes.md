@@ -2,7 +2,7 @@
 
 One feature, run through the full High Council chain. Each step shows the prompt, the role that handled it, and the deliverable it handed to the next role.
 
-The grocer and numbers are made up. The shape of the work is real.
+Inspired by my local grocer. The details and numbers are made up. The shape of the work is real.
 
 **The ask:** "Add AI to our app so it builds recipes from what's on the shopper's list."
 
