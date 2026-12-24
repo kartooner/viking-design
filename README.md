@@ -2,7 +2,7 @@
 
 An **AI-intent-first UX product design methodology** for teams building with AI. Viking gives you a clear, disciplined sequence — from value assessment to engineering handoff — so you build the right thing before you build the thing.
 
-**Version 1.2.1** · [Changelog](CHANGELOG.md)
+**Version 1.2.2** · [Changelog](CHANGELOG.md)
 
 ---
 
@@ -71,11 +71,15 @@ The slop detector and the `DESIGN.md` drafter also run from a terminal, straight
 npx github:kartooner/viking-design audit src
 ```
 
+Each finding names the file and line, such as `src/hero.css:12`.
+
 ---
 
 ## 🧭 See it in action
 
-[`examples/expense-receipts.md`](./examples/expense-receipts.md) runs one feature through the whole chain: "Add AI so people can snap a receipt and be done." The 5 Gates split that ask into four jobs. AI handles one, helps with one, and stays out of two. Every deliverable from every role is in the file.
+[`examples/grocery-recipes.md`](./examples/grocery-recipes.md) runs one feature through the whole chain: "Add AI to our app so it builds recipes from what's on the shopper's list." The 5 Gates split that ask into six jobs. AI handles one, helps with one, and stays out of four. Every deliverable from every role is in the file.
+
+For a second run, [`examples/expense-receipts.md`](./examples/expense-receipts.md) does the same with "Add AI so people can snap a receipt and be done."
 
 ---
 
@@ -126,7 +130,7 @@ viking-design/
 ├── bin/                      # CLI and installer (Node 18+)
 ├── scripts/                  # Slop detector, DESIGN.md drafter, context loader
 ├── tests/                    # Smoke tests: npm test
-├── docs/                     # Distribution and planning docs
+├── docs/                     # Distribution guide
 └── CHANGELOG.md
 ```
 

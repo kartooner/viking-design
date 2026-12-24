@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.2.2 · 2026-12-24
+
+### Added
+- `examples/grocery-recipes.md`: a grocer wants AI to build recipes from a shopper's list. It's now the lead worked example, and it uses the sources added in 1.2.0.
+- `viking-detect` reports the line of each finding, and reports every match instead of one per file.
+- `viking-detect` catches purple/blue gradients in Tailwind classes, in either color order, across several lines, and in radial and conic gradients.
+
+### Changed
+- `examples/expense-receipts.md`: the system map names the AI collaboration mode and where the employee evaluates the output, as `map.md` asks.
+
+### Fixed
+- `viking-detect` no longer flags Interstate, or `cursor: pointer` in minified CSS, as the Inter font.
+
+### Removed
+- The old landing page plan and spec in `docs/superpowers/`. That page lives in another repo.
+
 ## 1.2.1 · 2026-12-14
 
 ### Changed

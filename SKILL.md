@@ -63,7 +63,7 @@ Show the Discovery Map (this command list) and ask the user which stage they are
 ### 9. Document a Design System (`/viking-design document`)
 **Logic:** Run `node <skill-dir>/scripts/viking-document.mjs <path>` to draft a `DESIGN.md` from the project's existing tokens.
 
-See `examples/expense-receipts.md` for a full worked run of the chain.
+See `examples/grocery-recipes.md` for a full worked run of the chain, and `examples/expense-receipts.md` for a second one.
 
 ---
 

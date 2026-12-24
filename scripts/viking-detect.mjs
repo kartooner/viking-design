@@ -10,12 +10,30 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-// No /g flag: these are only used with .test(), and a global regex keeps
-// lastIndex between calls, which silently skips matches in later files.
+// Stock purples and blues that AI tools reach for: Tailwind's 500/600 shades,
+// plus the #667eea -> #764ba2 pair.
+const PURPLE_HEX = /#(?:8b5cf6|7c3aed|a855f7|9333ea|d946ef|764ba2)/i;
+const BLUE_HEX = /#(?:3b82f6|2563eb|6366f1|4f46e5|667eea)/i;
+
+// Tailwind gradient stops, e.g. from-purple-500, via-violet-600/50, to-blue-500.
+const STOP = '(?<![\\w-])(?:from|via|to)-';
+const PURPLE_STOP = `${STOP}(?:purple|violet|fuchsia)-\\d+`;
+const BLUE_STOP = `${STOP}(?:blue|indigo|sky|cyan)-\\d+`;
+// Stay inside one class string or @apply line.
+const SAME_CLASS_LIST = '[^"\'`;{}<>]*?';
+
+// Each regex finds candidates; the optional `where` narrows them.
 export const RULES = [
   {
     name: 'Generic AI Purple Gradient',
-    regex: /linear-gradient\(.*#(?:8b5cf6|a855f7|d946ef).*#(?:3b82f6|6366f1).*\)/i,
+    // One level of nested parens, so rgb() and var() stops don't end the match early.
+    regex: /(?:linear|radial|conic)-gradient\((?:[^()]|\([^()]*\))*\)/i,
+    where: match => PURPLE_HEX.test(match) && BLUE_HEX.test(match),
+    message: 'REJECT: Found generic AI-marketing purple/blue gradient. Use functional, brand-aware colors instead.'
+  },
+  {
+    name: 'Generic AI Purple Gradient',
+    regex: new RegExp(`${PURPLE_STOP}${SAME_CLASS_LIST}${BLUE_STOP}|${BLUE_STOP}${SAME_CLASS_LIST}${PURPLE_STOP}`),
     message: 'REJECT: Found generic AI-marketing purple/blue gradient. Use functional, brand-aware colors instead.'
   },
   {
@@ -30,12 +48,14 @@ export const RULES = [
   },
   {
     name: 'Gradient Text',
-    regex: /background-clip:\s*text/i,
+    // A -webkit- line next to the standard one is a single violation.
+    regex: /background-clip:\s*text(?:\s*;\s*(?:-webkit-)?background-clip:\s*text)?/i,
     message: 'REJECT: Gradient text is decorative slop. Use single solid colors and font-weight for emphasis.'
   },
   {
     name: 'Excessive Inter Usage',
-    regex: /font-family:.*['"]?Inter['"]?/i,
+    // Whole name only: not Interstate, and not `cursor: pointer` in minified CSS.
+    regex: /font-family:[^;{}<>]*?(?:(?<![\w-])|--font-)Inter(?:Variable)?(?![\w-])/i,
     message: 'NOTICE: Overused font "Inter" detected. Verify if "Geist" or a high-character alternative is more Viking-appropriate.'
   }
 ];
@@ -64,8 +84,21 @@ export function collectFiles(target) {
 export function scanFile(filePath) {
   const content = fs.readFileSync(filePath, 'utf-8');
   return RULES
-    .filter(rule => rule.regex.test(content))
-    .map(rule => ({ file: filePath, rule: rule.name, message: rule.message }));
+    .flatMap(rule => findMatches(rule, content).map(index => ({
+      file: filePath,
+      line: content.slice(0, index).split('\n').length,
+      rule: rule.name,
+      message: rule.message
+    })))
+    .sort((a, b) => a.line - b.line);
+}
+
+// matchAll needs /g and works on its own copy, so no lastIndex carries over
+// from one file to the next.
+function findMatches({ regex, where = () => true }, content) {
+  return [...content.matchAll(new RegExp(regex, `${regex.flags}g`))]
+    .filter(m => where(m[0]))
+    .map(m => m.index);
 }
 
 export function scan(targets) {
@@ -83,7 +116,7 @@ function run() {
     console.log('🛡️  EYE OF MIMIR: Design Slop Detected');
     console.log('------------------------------------');
     violations.forEach(v => {
-      console.log(`[${v.rule}] ${v.file}: ${v.message}`);
+      console.log(`[${v.rule}] ${v.file}:${v.line}: ${v.message}`);
     });
     process.exitCode = 1;
   } else {
