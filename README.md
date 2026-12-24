@@ -40,7 +40,9 @@ Seven specialized agents. One direction. Nothing ships until every role has sign
 npx skills add kartooner/viking-design
 ```
 
-Works with **Claude Code CLI** and **Gemini CLI**. Viking checks which MCP tools you have connected and uses the ones that fit the work: a design canvas (Paper, Pencil, Figma), a whiteboard (Miro, FigJam), or a component library (Storybook). Those names are examples. Another tool that does the same job works the same way. The written deliverable is always Markdown, and Viking asks before it writes to a design file. See [`reference/tooling.md`](./reference/tooling.md).
+Works with **Claude Code CLI** and **Gemini CLI**. Viking checks which MCP tools you have connected and uses the ones that fit the work: a design canvas, a whiteboard, a component library, a research library, product analytics, or a live page check. None of them are required. With nothing connected, it writes Markdown and works from what you give it. It asks before it writes to any connected tool. See [`reference/tooling.md`](./reference/tooling.md) for examples of each.
+
+Viking is meant to sit next to your other skills and plugins. This repo ships as a skill. If your team works with plugins, you can convert it to one in Claude, and it will use whatever tools your other plugins connect.
 
 Prefer to clone? `git clone` this repo, then run `npm run setup` to copy the skill into `~/.claude/skills/viking-design`. Node 18+ is the only requirement.
 

@@ -12,7 +12,13 @@ At the start of a session, the orchestrator looks at the connected MCP tools and
 | **Whiteboard** | Miro, FigJam | System mapping (Things, States, Rules) | **4. Heimdall** |
 | **Component or token source** | Storybook, Figma variables | Write specs against what already exists | **7. Thor** |
 | **Code host** | GitHub, GitLab | PRD ingestion and technical handoff | **1. Odin / 7. Thor** |
-| **Web browser** | Any browsing or search tool | Research and competitive analysis | **2. Mimir** |
+| **Web browser** | Any browsing or search tool | Desk research and competitive analysis | **2. Mimir** |
+| **Research library** | Dovetail | Findings from the team's own users | **2. Mimir** |
+| **Product analytics** | Amplitude, PostHog | Size the problem with real numbers | **3. Tyr** |
+| **Pattern library** | Mobbin | See how shipped products handle a flow | **5. Loki** |
+| **Live page check** | Chrome DevTools, axe | Check the rendered page during the audit | **1. Odin** |
+
+None of these are required. Viking uses what is connected and falls back to what it has.
 
 - **One tool, several jobs.** Figma can be a canvas and a token source. Use it for each job it can do.
 - **Several tools, one job.** Use the one the user named or the one that holds the project's files. If that isn't clear, ask.
@@ -24,9 +30,9 @@ At the start of a session, the orchestrator looks at the connected MCP tools and
 
 ## ✋ Ask Before Writing
 
-Reading a connected file is fine when the work needs it. Before writing to a design file or whiteboard, ask. This covers every tool and every role.
+Reading a connected file is fine when the work needs it. Before writing to any connected tool, ask. That covers design files, whiteboards, research docs, dashboards, and issues, for every role.
 
-- Name the file and say what you will add or change.
+- Name the file or project and say what you will add or change.
 - A yes covers that file and that change. Ask again for a different file, or before changing or deleting work that was already there.
 - If the user already asked for that change in that file, that is the yes.
 - If the answer is no, or there is no answer, deliver the Markdown.
@@ -35,11 +41,23 @@ Reading a connected file is fine when the work needs it. Before writing to a des
 
 ## 🛡️ Mandates by Job
 
+### 1. Odin (Creative Director) + live page check
+The slop detector reads source files. It can't see contrast, focus, or layout as rendered. If a page can be opened, Odin checks it in light and dark mode and at phone width: text contrast, visible focus, and touch target size. He reports tool results and his own judgment separately. A clean automated scan is not proof that a page is accessible. With no tool or no page, he says the rendered page was not checked.
+
+### 2. Mimir (UX Researcher) + research library
+Mimir looks for existing findings before he plans new research. He links each finding to its source, with the date and who was studied. He keeps names and other personal details out of deliverables. With no library, he asks what research exists and marks the rest as assumptions.
+
+### 3. Tyr (Creative Strategist) + product analytics
+Tyr uses real numbers to size the problem, and states the metric, date range, and segment. Analytics show what people did, not why. With no analytics, he labels his sizing as an estimate.
+
 ### 4. Heimdall (Systems Architect) + whiteboard
 Heimdall can offer to draw the **Things, States, Rules** map on the board. He still gives the Markdown map, so Loki has something to build from.
 
 ### 5. Loki (Flow Designer) + design canvas
 Loki can offer to render the UI recipes as frames or components. The written recipe still comes first: the rules, states, and edge cases are the deliverable, and the frames show it.
+
+### 5. Loki (Flow Designer) + pattern library
+Loki can look at how shipped products handle a similar flow. This comes after the system map, never before it. Common is not the same as right, so he says what he took and why it fits these users.
 
 ### 7. Thor (Handoff Specialist) + component or token source
 Before writing a spec, Thor looks up the components the team already has. He names the real component and its props, and marks anything that doesn't exist yet as new. If a lookup finds nothing, he says so and never guesses a name.
@@ -52,4 +70,4 @@ Thor hands off normative tokens through `DESIGN.md`. If the connected tool can s
 
 When a tool matches, say so in one line at the start of the session. For example:
 
-`> Detected: Paper (design canvas), Storybook (components). I'll ask before writing to a Paper file.`
+`> Detected: Paper (design canvas), Storybook (components). I'll ask before writing to either.`

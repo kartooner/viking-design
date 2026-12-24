@@ -5,14 +5,18 @@
 ### Added
 - Paper is a named design canvas. Loki can offer to render UI recipes there.
 - Storybook is a named component source. Thor looks up the components a team already has before writing a spec.
-- `tooling.md`: ask before writing to any design file or whiteboard. Before, this only covered syncing tokens to Figma.
+- Odin's audit checks the rendered page when a browser or accessibility tool is connected, such as Chrome DevTools or axe. If it can't, it says so.
+- Mimir uses a connected research library, such as Dovetail, for findings from the team's own users.
+- Product analytics (Amplitude, PostHog) for Tyr and pattern libraries (Mobbin) for Loki.
+- `tooling.md`: ask before writing to any connected tool. Before, this only covered syncing tokens to Figma.
 - `tooling.md`: what to do when several tools fit, none fit, or a connected tool fails.
 
 ### Changed
-- Viking matches connected tools by the job they do, not by brand. The named tools are examples, so others that do the same job work without a new release.
+- Viking matches connected tools by the job they do, not by brand. The named tools are examples, so others that do the same job work without a new release. None are required.
+- README says how Viking fits next to other skills and plugins.
 
 ### Not tested yet
-- Paper and Storybook support is written from their docs. Neither has had a live run with Viking.
+- The tools added in this release are named from their vendors' docs. None has had a live run with Viking.
 
 ## 1.2.2 · 2026-12-24
 
