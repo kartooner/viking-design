@@ -33,7 +33,7 @@ Tools:
   audit     1. Odin: AI Slop Test. Runs the slop detector on [path] (default: .)
   document  Draft a DESIGN.md from [path]'s tokens (default: .)
 
-Worked example: ${path.join(root, 'examples', 'expense-receipts.md')}
+Worked example: ${path.join(root, 'examples', 'grocery-recipes.md')}
 `);
 }
 

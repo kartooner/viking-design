@@ -153,6 +153,11 @@ Card transaction: Unmatched | Matched | Mismatch
 Photo -> AI reads merchant, date, total, category -> Employee confirms
 total and category -> Rules engine checks policy -> Expense line Ready
 
+| AI touchpoint | Collaboration mode | Who evaluates, and where | What they can do |
+|---|---|---|---|
+| Read the receipt | Generative: drafts merchant, date, and total | Employee, on the Review card, before the line is Ready | Edit any field; must confirm the total |
+| Suggest a category | Generative: suggests one value | Employee, on the Review card, before the line is Ready | Pick another, or fill it in when empty |
+
 ## Mirror
 Card charge with no receipt -> line drafted from the card feed ->
 3+ in a month -> employee sees it on their next report -> 3 months
@@ -294,8 +299,8 @@ The slop detector runs first:
 ```
 🛡️  EYE OF MIMIR: Design Slop Detected
 ------------------------------------
-[Generic AI Purple Gradient] src/receipts/review-card.css: REJECT: Found generic AI-marketing purple/blue gradient. ...
-[Gradient Text] src/receipts/review-card.css: REJECT: Gradient text is decorative slop. ...
+[Generic AI Purple Gradient] src/receipts/review-card.css:12: REJECT: Found generic AI-marketing purple/blue gradient. ...
+[Gradient Text] src/receipts/review-card.css:19: REJECT: Gradient text is decorative slop. ...
 ```
 
 Someone styled the "We filled this in" banner like an AI product launch. Odin's critique: the banner is the deterministic top of the sandwich. It should look like the rest of the app, because it *is* the app talking, not the model. Solid surface, regular weight, same type as the form.
