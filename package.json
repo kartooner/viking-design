@@ -1,6 +1,6 @@
 {
   "name": "viking-design",
-  "version": "1.2.2",
+  "version": "1.3.0",
   "description": "An AI-intent-first UX product design methodology and agentic framework.",
   "main": "bin/viking.js",
   "bin": {
