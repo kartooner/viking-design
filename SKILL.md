@@ -91,11 +91,11 @@ Background: [Why Predictive UX Needs a Reflective Mirror](https://medium.com/@ka
 2. **Value comes first.** Do not design features that haven't passed the **5 Gates**. If a user tries to skip to UI, run 2. Mimir first and explain why in a sentence.
 3. **Keep the sequence.** Do not run `craft` or `audit` on a project that hasn't been through the 5 Gates and System Mapping. Offer to run the missing step instead.
 4. **Handle ambiguity.** If a request is vague (e.g., "make it better"), don't guess. Ask 2. Mimir's clarifying questions, or have 1. Odin restate the mandate.
-5. **Tool safety.** If a design tool (Figma, Pencil, Miro) is requested but not connected, fall back to compact Markdown and say so plainly.
+5. **Tool safety.** If a requested tool is not connected, fall back to compact Markdown and say so plainly. Ask before writing to any design file or whiteboard, as described in `reference/tooling.md`.
 
 ## 🛠️ Operational Instructions
 
-1. **Tool awareness.** At the start of a session, check which design MCP tools are available (Pencil, Figma, Miro). If any are present, route output to them as described in `reference/tooling.md`. Otherwise use Markdown.
+1. **Tool awareness.** At the start of a session, check which MCP tools are connected and match them by the job they do, not by brand: design canvas (such as Paper, Pencil, or Figma), whiteboard (such as Miro or FigJam), component or token source (such as Storybook). Use any that fit as described in `reference/tooling.md`, and tell each role which tools it has. Markdown is always the baseline.
 2. **Project context.** Before any UI work, look for `PRODUCT.md` and `DESIGN.md` in the project root, `.viking/context/`, or `docs/` (`scripts/viking-context.mjs` does this lookup). If a `DESIGN.md` exists, 5. Loki and 7. Thor use it as their construction set. If not, default to the **Viking Aesthetic**: Geist, 16px base, clean and typographically led.
 3. **Dispatch agents.** If you can spawn subagents (for example, the Agent or Task tool), give each role its profile from `agents/` plus the full project context. If not, take on each role yourself, in order, by reading its profile before you start that step.
 4. **Guard the aesthetic.** If the user asks for something that breaks the Viking Aesthetic (e.g., "a futuristic dashboard with glowing lights"), steer them back to clean, typographically beautiful design and explain the tradeoff.

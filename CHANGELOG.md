@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.3.0 · 2026-12-24
+
+### Added
+- Paper is a named design canvas. Loki can offer to render UI recipes there.
+- Storybook is a named component source. Thor looks up the components a team already has before writing a spec.
+- `tooling.md`: ask before writing to any design file or whiteboard. Before, this only covered syncing tokens to Figma.
+- `tooling.md`: what to do when several tools fit, none fit, or a connected tool fails.
+
+### Changed
+- Viking matches connected tools by the job they do, not by brand. The named tools are examples, so others that do the same job work without a new release.
+
+### Not tested yet
+- Paper and Storybook support is written from their docs. Neither has had a live run with Viking.
+
 ## 1.2.2 · 2026-12-24
 
 ### Added
