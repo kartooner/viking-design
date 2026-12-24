@@ -9,7 +9,7 @@
 - Mimir uses a connected research library, such as Dovetail, for findings from the team's own users.
 - Product analytics (Amplitude, PostHog) for Tyr and pattern libraries (Mobbin) for Loki.
 - `tooling.md`: ask before writing to any connected tool. Before, this only covered syncing tokens to Figma.
-- `tooling.md`: what to do when several tools fit, none fit, or a connected tool fails.
+- `tooling.md`: what to do with in-house tools, and when several tools fit, none fit, or a connected tool fails.
 
 ### Changed
 - Viking matches connected tools by the job they do, not by brand. The named tools are examples, so others that do the same job work without a new release. None are required.

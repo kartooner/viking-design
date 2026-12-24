@@ -18,10 +18,11 @@ At the start of a session, the orchestrator looks at the connected MCP tools and
 | **Pattern library** | Mobbin | See how shipped products handle a flow | **5. Loki** |
 | **Live page check** | Chrome DevTools, axe | Check the rendered page during the audit | **1. Odin** |
 
-None of these are required. Viking uses what is connected and falls back to what it has.
+Viking is tool-agnostic. It recognizes some tools out of the box, and falls back to what it has when none are connected. None are required. It should always complement the user's other tools, skills, and plugins, never take over from them.
 
 - **One tool, several jobs.** Figma can be a canvas and a token source. Use it for each job it can do.
 - **Several tools, one job.** Use the one the user named or the one that holds the project's files. If that isn't clear, ask.
+- **In-house tools.** A company's own developers may have built a plugin or API tool that isn't named here. Go by what its description says it does, and follow any rules it comes with. If the description isn't clear, ask what it's for before using it.
 - **No match.** Leave the tool alone. Other skills and tools may be using it.
 - **Requested but not connected.** Fall back to compact Markdown and say so plainly.
 - **Connected but failing.** Some tools need their app or dev server running. Say what failed, then carry on in Markdown.
