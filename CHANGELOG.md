@@ -13,7 +13,7 @@
 
 ### Changed
 - Viking matches connected tools by the job they do, not by brand. The named tools are examples, so others that do the same job work without a new release. None are required.
-- README says how Viking fits next to other skills and plugins.
+- README says how Viking fits next to other skills and plugins, and how to have Claude make it a plugin or Gemini make it a skill.
 
 ### Not tested yet
 - The tools added in this release are named from their vendors' docs. None has had a live run with Viking.
